@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Juan Pablo Hernández Araque">
+    <title>“Ejemplo CSS # 2</title>
+</head>
+<style>
+    body {
+        margin: 0px;
+    }
+
+    .espaciado {
+        border-top: 4px solid white;
+        margin-top: 30px;
+
+    }
+
+    .encabezado {
+        background-color: #1a2e4a;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0px;
+        height: 50px;
+    }
+
+    .encabezado h1 {
+        color: white;
+        font-size: 20px;
+        margin: 0px;
+        letter-spacing: 3px;
+    }
+
+    .encabezado a {
+        color: white;
+        text-decoration: none;
+        margin-left: 15px;
+        font-size: 11px;
+        font-weight: bold;
+    }
+
+
+    .imagen {
+        background-image: url(../recursos/imagenes/flores.jfif);
+        background-color: #4a6fa5;
+        height: 220px;
+        display: flex;
+        align-items: flex-end;
+        margin-left: 100px;
+        margin-right: 100px;
+
+    }
+
+    .imagen p {
+        color: white;
+        font-size: 12px;
+        max-width: 400px;
+        background-color: rgba(180, 60, 60, 0.7);
+        padding: 10px;
+    }
+
+    .flexContainer {
+        display: flex;
+        margin: 0px;
+        background-color: #f2f2f2;
+    }
+
+    .caja-azul {
+        background-color: #4a90c4;
+        width: 40%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 40px;
+        margin-left: 100px;
+        margin-right: 10px;
+    }
+
+    .caja-azul h2 {
+        color: white;
+        font-size: 28px;
+        letter-spacing: 2px;
+        margin: 0px;
+    }
+
+    .caja-contenido {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        padding: 25px;
+        gap: 15px;
+        border-bottom: 1px solid #ddd;
+        margin-right: 10px;
+    }
+
+    .caja-contenido img {
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        border: 3px solid #4a90c4;
+
+    }
+
+    .caja-contenido p {
+        font-size: 12px;
+        color: #555;
+        margin-left: 10px;
+        margin-right: 100px;
+    }
+
+    .flexContainer2 {
+        display: flex;
+        margin: 0px;
+        background-color: #f2f2f2;
+    }
+
+    .caja-fotos {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        padding: 25px;
+    }
+
+    .miembro {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+        margin-left: 150px;
+        margin-right: 10px;
+    }
+
+    .miembro img {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        border: 3px solid white;
+    }
+
+    .miembro p {
+        font-size: 11px;
+        font-weight: bold;
+        color: #333;
+        margin: 0px;
+        text-align: center;
+    }
+
+    .caja-oscura {
+        background-color: #4a90c4;
+        width: 40%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 100px;
+        margin-left: 10px;
+        padding: 40px;
+    }
+
+    .caja-oscura h2 {
+        color: white;
+        font-size: 28px;
+        letter-spacing: 2px;
+        margin: 0px;
+    }
+
+    .flexContainer3 {
+        display: flex;
+        margin: 0px;
+        background-color: #f2f2f2;
+    }
+
+    .caja-naranja {
+        background-color: #e8a020;
+        width: 40%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 40px;
+        margin-left: 100px;
+        margin-right: 10px;
+
+    }
+
+    .caja-naranja h2 {
+        color: white;
+        font-size: 28px;
+        letter-spacing: 2px;
+        margin: 0px;
+    }
+
+    .caja-servicios {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        margin-right: 100px;
+        margin-left: 10px;
+        gap: 10px;
+    }
+
+    .item-servicio {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        padding: 18px 25px;
+        border-bottom: 1px solid #333;
+        background-color: #222;
+    }
+
+    .item-servicio:hover {
+        background-color: #e8a020;
+    }
+
+    .icono {
+        width: 40px;
+        height: 40px;
+        background-color: #444;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .icono img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .item-servicio h3 {
+        font-size: 13px;
+        color: white;
+        margin: 0px;
+    }
+
+    .item-servicio p {
+        font-size: 11px;
+        color: #aaa;
+        margin: 0px;
+    }
+</style>
+
+<body>
+
+    <div class="encabezado">
+        <h1>KARMA</h1>
+        <nav>
+            <a href="#">HOME</a>
+            <a href="#">ABOUT US</a>
+            <a href="#">SERVICES</a>
+            <a href="#">PORTFOLIO</a>
+            <a href="#">BLOG</a>
+            <a href="#">CONTACT</a>
+        </nav>
+    </div>
+
+    <div class="imagen">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati nobis non, rerum vitae magni eaque commodi
+            a? Laudantium, molestiae. Numquam fugit praesentium dolor quis ad quibusdam quasi delectus omnis itaque?</p>
+    </div>
+    <div class="espaciado"></div>
+
+    <div class="flexContainer">
+        <div class="caja-azul">
+            <h2>ABOUT US</h2>
+        </div>
+        <div class="caja-contenido">
+            <img src="../recursos/imagenes/empresaria.jfif" alt="Leara">
+            <div>
+                <p><strong>Laura Mendez</strong> — CEO</p>
+                <br>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis praesentium labore aut. Nesciunt
+                    consectetur, nisi alias voluptates aspernatur, modi nihil illo earum accusamus unde reiciendis
+                    doloribus. Necessitatibus, quia explicabo. Placeat?</p>
+            </div>
+        </div>
+    </div>
+    <div class="espaciado"></div>
+
+    <div class="flexContainer2">
+        <div class="caja-fotos">
+            <div class="miembro">
+                <img src="../recursos/imagenes/anagomez.jfif" alt="Ana Gomez">
+                <p>Ana Gómez</p>
+                <p>Manager</p>
+            </div>
+            <div class="miembro">
+                <img src="../recursos/imagenes/juanperez.jfif" alt="Juan Perez">
+                <p>Juan Pérez</p>
+                <p>Designer</p>
+            </div>
+            <div class="miembro">
+                <img src="../recursos/imagenes/carlosruiz.jfif" alt="Carlos Ruiz">
+                <p>Carlos Ruiz</p>
+                <p>Artist</p>
+            </div>
+        </div>
+        <div class="caja-oscura">
+            <h2>OUR TEAM</h2>
+        </div>
+    </div>
+    <div class="espaciado"></div>
+
+
+    <div class="flexContainer3">
+        <div class="caja-naranja">
+            <h2>SERVICES</h2>
+        </div>
+        <div class="caja-servicios">
+            <div class="item-servicio">
+                <div class="icono">
+                    <img src="../recursos/imagenes/lapiz.png" alt="">
+                </div>
+                <div>
+                    <h3>Web Design</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iusto recusandae inventore voluptates.
+                        Maxime iste saepe delectus commodi beatae alias excepturi harum, quisquam ea, quam vitae rerum
+                        error labore reiciendis voluptate?</p>
+                </div>
+            </div>
+            <div class="item-servicio">
+                <div class="icono">
+                    <img src="../recursos/imagenes/configuracion.png" alt="">
+                </div>
+                <div>
+                    <h3>Development</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque perferendis placeat at deserunt
+                        voluptatem dolores deleniti, quasi nihil quidem a alias, temporibus modi culpa omnis, veritatis
+                        saepe! Aperiam, deserunt sit.</p>
+                </div>
+            </div>
+            <div class="item-servicio">
+                <div class="icono">
+                    <img src="../recursos/imagenes/wifi.png" alt="">
+                </div>
+                <div>
+                    <h3>Marketing</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae nostrum consectetur autem totam
+                        dolorum fugit reprehenderit incidunt error inventore nesciunt magnam, atque ipsam nam delectus
+                        enim nulla libero ratione voluptates.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <a href="../index.html">Volver a Inicio</a>
+
+</body>
+
+</html>

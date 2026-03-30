@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Juan Pablo Hernández Araque">
+    <title>Ejemplo CSS # 1</title>
+</head>
+
+
+<style>
+    body {
+        margin: 0px;
+    }
+
+    .encabezado {
+        text-align: center;
+        background-color: #FFD700;
+        height: 250px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    h1 {
+        color: white;
+        font-size: 80px;
+        margin-top: 5px;
+    }
+
+
+
+    .botones {
+        background-color: #bdbdbd;
+        display: flex;
+        justify-content: space-around;
+        padding: 20px;
+    }
+
+    .botones a {
+        background-color: white;
+        color: #f4d03f;
+        text-decoration: none;
+        margin: 0 10px;
+        padding: 10px 20px;
+        border: 2px solid black;
+        font-weight: bold;
+
+    }
+
+
+    .flexContainer {
+        display: flex;
+        justify-content: space-around;
+        margin: 0px;
+        background-color: #4d4d4d;
+        padding: 1px;
+
+    }
+
+    .caja {
+        flex: 1;
+        margin: 10px;
+        background-color: white;
+        border: 1px solid #ccc;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+
+    }
+
+    .caja img {
+        max-width: 100%;
+        height: auto;
+        margin-bottom: 15px;
+        background-color: white;
+        padding: 10px;
+        border: 1px solid #ddd;
+    }
+
+    .caja p {
+        flex: 1;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .caja button {
+        padding: 10px;
+        background-color: #f0f0f0;
+        border: 1px solid #ccc;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    footer {
+        text-align: center;
+        background-color: #FFD700;
+        padding: 1px;
+        margin-top: 1px;
+        border-top: 4px solid black;
+    }
+</style>
+
+<body>
+    <div class="encabezado">
+        <h1>Power Grid Homepage</h1>
+    </div>
+
+    <div class="botones">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Blog</a>
+        <a href="#">Careers</a>
+        <a href="#">Contact Us</a>
+    </div>
+
+    <div class="flexContainer">
+        <div class="caja">
+            <img src="../recursos/imagenes/castillo.jfif" alt="Castillo">
+            <p>This is some awesome content that is on the page.</p>
+            <button>Go Somewhere</button>
+        </div>
+        <div class="caja">
+            <img src="../recursos/imagenes/venado.jfif" alt="Venado">
+            <p>This is more content than the previous box, but less than the next.</p>
+            <button>Click Me</button>
+        </div>
+        <div class="caja">
+            <img src="../recursos/imagenes/cabra.jpg" alt="Cabra">
+            <p>We have lots of content here to show that content can grow, and everything can be the same size if you
+                use flexbox. Even if this has tons of text, it will line up with the other sections.</p>
+            <button>Do Something</button>
+        </div>
+    </div>
+
+
+    <footer>
+        <p>Copyright © 2016</p>
+    </footer>
+
+
+    <a href="../index.html">Volver a Inicio</a>
+
+</body>
+
+</html>

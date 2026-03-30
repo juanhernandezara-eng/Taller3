@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Juan Pablo Hernández Araque">
+    <title>Ejemplo CSS # 3</title>
+</head>
+<style>
+    body {
+            margin: 0px;
+            font-size: 13px;
+            background-color: white;
+        }
+ 
+        .menu-navegacion {
+            background-color: white;
+            border-bottom: 1px solid #ccc;
+            padding: 10px;
+            display: flex;
+            gap: 5px;
+        }
+ 
+        .menu-navegacion a {
+            color: blue;
+            text-decoration: none;
+            padding: 5px;
+            font-size: 13px;
+            border-right: 1px solid #ccc;
+        }
+ 
+
+        .contenedor-principal {
+            border: 1px solid #aaa;
+            margin: 15px;
+            padding: 15px;
+        }
+ 
+        .etiqueta-grupo {
+            font-size: 12px;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+ 
+        
+        .tres-columnas {
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+        }
+ 
+        
+        .columna-uno {
+            flex: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+ 
+        .columna-uno img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border: 1px solid #ccc;
+        }
+ 
+        .columna-uno p {
+            font-size: 12px;
+            color: #333;
+            line-height: 1.6;
+            margin: 0px;
+        }
+ 
+       
+        .columna-dos {
+            flex: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+ 
+        .columna-dos img {
+            width: 100%;
+            height: 130px;
+            object-fit: cover;
+            border: 1px solid #ccc;
+            margin-top: 35px;
+        }
+ 
+        .columna-dos p {
+            font-size: 12px;
+            color: #333;
+            line-height: 1.6;
+            margin: 0px;
+        }
+ 
+        .columna-tres {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+ 
+        .columna-tres img {
+            width: 100%;
+            height: 60px;
+            object-fit: cover;
+            border: 1px solid #ccc;
+        }
+ 
+    </style>
+</style>
+<body>
+    <div class="menu-navegacion">
+        <a href="#">Opción 1</a>
+        <a href="#">Opción 2</a>
+        <a href="#">Opción 3</a>
+        <a href="#">Opción 4</a>
+        <a href="#">Opción 5</a>
+        <a href="#">Opción 6</a>
+    </div>
+    <div class="contenedor-principal">
+        <p class="etiqueta-grupo">Group Name</p>
+ 
+        <div class="tres-columnas">
+            <div class="columna-uno">
+                <img src="../recursos/imagenes/imagen1.jfif" alt="Imagen 1">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Illum voluptatem molestias fuga excepturi facere minus doloremque quibusdam deserunt odit tenetur, porro natus similique vel, maiores mollitia itaque repellat cupiditate sit!</p>
+            </div>
+            <div class="columna-dos">
+                <img src="../recursos/imagenes/imagen2.jfif" alt="Imagen 2">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis iure consectetur labore suscipit esse ut officia, enim vel, alias culpa qui ullam aliquid ex quaerat maiores recusandae! Minus, cumque iusto.</p>
+            </div>
+            <div class="columna-tres">
+                <img src="../recursos/imagenes/imagen3.jfif" alt="Imagen 3">
+                <img src="../recursos/imagenes/imagen4.jfif" alt="Imagen 4">
+                <img src="../recursos/imagenes/imagen5.jfif" alt="Imagen 5">
+                <img src="../recursos/imagenes/imagen6.jfif" alt="Imagen 6">
+                <img src="../recursos/imagenes/imagen7.jfif" alt="Imagen 7">
+            </div>
+ 
+        </div>
+    </div>
+
+
+    <a href="../index.html">Volver a Inicio</a>
+    
+</body>
+</html>
